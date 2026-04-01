@@ -1,0 +1,103 @@
+import { Product } from '@/types';
+
+export const products: Product[] = [
+  // Baju
+  {
+    id: 'baju-1',
+    name: 'Premium Cotton T-Shirt',
+    category: 'baju',
+    price: 150000,
+    description: 'Baju kaos premium dengan bahan cotton 100% yang nyaman dan breathable. Cocok untuk sehari-hari.',
+    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'baju-2',
+    name: 'Urban Hoodie',
+    category: 'baju',
+    price: 350000,
+    description: 'Hoodie urban dengan desain modern. Bahan fleece lembut dan hangat, cocok untuk cuaca dingin.',
+    image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'baju-3',
+    name: 'Classic Denim Jacket',
+    category: 'baju',
+    price: 450000,
+    description: 'Jaket denim klasik dengan kualitas premium. Stylish dan tahan lama.',
+    image: 'https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'baju-4',
+    name: 'Casual Polo Shirt',
+    category: 'baju',
+    price: 200000,
+    description: 'Polo shirt casual yang elegan. Cocok untuk acara formal maupun kasual.',
+    image: 'https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'baju-5',
+    name: 'Slim Fit Jeans',
+    category: 'baju',
+    price: 380000,
+    description: 'Jeans slim fit dengan potongan modern. Nyaman dan stylish.',
+    image: 'https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'baju-6',
+    name: 'Summer Linen Shirt',
+    category: 'baju',
+    price: 280000,
+    description: 'Baju linen summer yang breathable. Perfect untuk cuaca panas.',
+    image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop',
+  },
+
+  // Parfume
+  {
+    id: 'parfume-1',
+    name: 'Chanel Coco Mademoiselle',
+    category: 'parfume',
+    price: 850000,
+    description: 'Parfume klasik dengan aroma floral dan woody. Elegant dan sophisticated.',
+    image: 'https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'parfume-2',
+    name: 'Dior Sauvage',
+    category: 'parfume',
+    price: 780000,
+    description: 'Parfume masculine dengan aroma fresh dan spicy. Confidence booster.',
+    image: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'parfume-3',
+    name: 'Gucci Bloom',
+    category: 'parfume',
+    price: 720000,
+    description: 'Parfume floral dengan aroma jasmine dan tuberose. Fresh dan feminine.',
+    image: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'parfume-4',
+    name: 'Tom Ford Black Orchid',
+    category: 'parfume',
+    price: 950000,
+    description: 'Parfume luxury dengan aroma dark floral dan truffle. Bold dan memorable.',
+    image: 'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'parfume-5',
+    name: 'Versace Dylan Blue',
+    category: 'parfume',
+    price: 550000,
+    description: 'Parfume fresh dengan aroma citrus dan aquatic. Perfect untuk daily use.',
+    image: 'https://images.unsplash.com/photo-1592915784280-6d7fa8c3e5b2?w=400&h=400&fit=crop',
+  },
+  {
+    id: 'parfume-6',
+    name: 'YSL Libre',
+    category: 'parfume',
+    price: 820000,
+    description: 'Parfume bold dengan aroma lavender dan orange blossom. Empowering.',
+    image: 'https://images.unsplash.com/photo-1615634260167-c8cdede054b4?w=400&h=400&fit=crop',
+  },
+];
