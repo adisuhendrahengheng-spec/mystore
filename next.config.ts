@@ -7,14 +7,6 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'images.unsplash.com',
       },
-      {
-        protocol: 'https',
-        hostname: 'cdn.phototourl.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'files.catbox.moe',
-      },
     ],
   },
 };
