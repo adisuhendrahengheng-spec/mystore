@@ -35,11 +35,31 @@ export default function ImageUpload({ value, onChange }: ImageUploadProps) {
     setIsUploading(true);
 
     try {
-      // Convert to base64
+      // Convert to base64 for preview
       const reader = new FileReader();
-      reader.onload = () => {
-        const result = reader.result as string;
-        onChange(result);
+      reader.onload = async () => {
+        const base64 = reader.result as string;
+        
+        // Upload to Cloudinary
+        try {
+          const response = await fetch('/api/upload', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ image: base64 }),
+          });
+          
+          const data = await response.json();
+          if (data.url) {
+            onChange(data.url);
+          } else {
+            // Fallback to base64 if API fails
+            onChange(base64);
+          }
+        } catch {
+          // Fallback to base64
+          onChange(base64);
+        }
+        
         setIsUploading(false);
       };
       reader.onerror = () => {
