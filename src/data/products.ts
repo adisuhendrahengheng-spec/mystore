@@ -8,7 +8,7 @@ export const products: Product[] = [
     category: 'baju',
     price: 150000,
     description: 'Baju kaos premium dengan bahan cotton 100% yang nyaman dan breathable. Cocok untuk sehari-hari.',
-    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop',
+    image: 'https://files.fm/u/n9q6sfxztu',
   },
   {
     id: 'baju-2',
